@@ -1,0 +1,6 @@
+{
+  "name": "SIKKU-AMBS",
+  "description": "Sistem Informasi Kegiatan dan Kesejahteraan Ukhro — Pondok Pesantren Al Amaanah",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
